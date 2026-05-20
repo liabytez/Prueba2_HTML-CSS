@@ -96,12 +96,22 @@ button:hover {
     }
 }
 
+.inicio {
+    border-top: 1px solid #474747;
+    margin: 1rem;
+    text-align: center;
+    padding: 1rem;
+}
+
 footer {
     background-color: #1d1d1d;
     color: white;
+    text-align: center;
+    padding: 1rem;
+    border-bottom-left-radius: 8%;
+    border-bottom-right-radius: 8%;
 
     span {
         color: #e44172;
     }
 }
-
